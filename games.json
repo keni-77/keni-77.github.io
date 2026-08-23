@@ -7,7 +7,7 @@
   },
   {
     "title": "HEXSNAKE",
-    "description": "六角形盤面上を動き回るヘビのゲーム",
+    "description": "Q,W,E,A,S,Dキーで六角形盤面上のヘビを操作するゲーム",
     "url": "https://keni-77.github.io/hexsnake/",
     "image": "https://keni-77.github.io/hexsnake/icon.png"
   },
